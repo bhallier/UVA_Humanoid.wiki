@@ -1,3 +1,5 @@
 Welcome to the UVA Humanoid wiki!
 
-Setting up SSH
+
+Links:
+[Setting up SSH](https://github.com/bhallier/UVA_Humanoid/wiki/SSH)
