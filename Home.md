@@ -1,5 +1,8 @@
 Welcome to the UVA Humanoid wiki!
 
+Useful tools/software:  
++ dxl_monitor is a program included in the HROS-1 repo that lists the pass/fail status of each servo (good for debugging). While this tool is running, you can send 'd' to read the current control table (Accels, Gyro, Voltage, etc...)
+
 Info/Guides:  
 + [Setting up SSH](https://github.com/bhallier/UVA_Humanoid/wiki/SSH)
 
