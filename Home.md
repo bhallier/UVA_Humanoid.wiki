@@ -1,1 +1,3 @@
-Welcome to the UVA_Humanoid wiki!
+Welcome to the UVA Humanoid wiki!
+
+Setting up SSH
