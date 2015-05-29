@@ -20,7 +20,15 @@ Download PUTTY
 + `cd HROS1-Framework/Linux/project/walk_tuner`  
 `make`  
 `sudo./walk_tuner`
-  
+
++ `cd HROS1-Framework/Linux/project/rme`  
+`make`  
+`sudo./rme`
+
+'on' turns the robot servos on in rme
+'list' shows the list of commands in rme  
+'set' sets the servo position in rme
+
 ls shows all the files within that folder  
 cd moves to uppermost folder 
 cd .. moves up two folders 
