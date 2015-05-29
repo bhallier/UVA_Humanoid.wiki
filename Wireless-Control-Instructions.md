@@ -28,6 +28,8 @@ Download PUTTY
 'on' turns the robot servos on in rme
 'list' shows the list of commands in rme  
 'set' sets the servo position in rme
+'i' creates a new column in rme
+'i 1' creates a second column in rme and so forth
 
 ls shows all the files within that folder  
 cd moves to uppermost folder 
