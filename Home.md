@@ -6,6 +6,7 @@ Useful tools/software:
 Info/Guides:  
 + [Setting Up Wireless](https://github.com/bhallier/UVA_Humanoid/wiki/Wireless-Control-Instructions)  
 + [Setting up SSH](https://github.com/bhallier/UVA_Humanoid/wiki/SSH)
++ [Setting up the Node Server] (https://github.com/bhallier/UVA_Humanoid/wiki/Node-Server-Info)
 
 Trossen resources:  
 + Humanoid [info](http://learn.trossenrobotics.com/38-interbotix-robots/164-hr-os1-humanoid-overview.html) from Trossen  
